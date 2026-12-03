@@ -6,6 +6,7 @@ background: "Some exposure to RMT, especially the diagrammatic/$1/N$ expansion w
 llm: "Claude"
 tags: [seed]
 math: true
+topic: probability
 ---
 
 # Free Probability: The Non-Commutative Central Limit Theorem

@@ -6,6 +6,7 @@ background: "Statistical mechanics, free energy, basic path integrals or variati
 llm: "Claude"
 tags: [seed]
 math: true
+topic: statphys
 ---
 
 # Instantons in Statistical Physics

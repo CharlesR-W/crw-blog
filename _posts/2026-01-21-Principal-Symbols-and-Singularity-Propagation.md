@@ -6,6 +6,7 @@ background: "Some PDE exposure, WKB at the 'I've seen the ansatz' level. The key
 llm: "Claude"
 tags: [seed]
 math: true
+topic: analysis
 ---
 
 # Singularities Propagate Along Hamilton Flows

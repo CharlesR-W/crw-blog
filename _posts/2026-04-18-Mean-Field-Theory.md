@@ -6,6 +6,7 @@ background: "Undergrad statistical mechanics (partition functions, free energy) 
 llm: "Claude"
 tags: [seed]
 math: true
+topic: statphys
 ---
 
 # Mean Field Theory

@@ -1,0 +1,6 @@
+{% assign post = include.post %}<div class="learn-item">
+  <h4><span class="learn-kind">{% if post.tags contains 'widget' %}widget{% else %}seed prompt{% endif %}</span><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h4>
+  <div class="meta">{{ post.date | date: "%B %d, %Y" }}{% if post.llm %} · via {{ post.llm }}{% endif %} {% if post.math %}<span class="badge">math</span>{% endif %}{% assign wc = post.content | number_of_words %}{% if wc > 3000 %}<span class="badge">long</span>{% endif %}</div>
+  {% if post.motivation %}<div class="context"><strong>Motivation:</strong> {{ post.motivation }}</div>{% endif %}
+  {% if post.background %}<div class="context"><strong>Background:</strong> {{ post.background }}</div>{% endif %}
+</div>

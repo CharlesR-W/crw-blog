@@ -6,6 +6,7 @@ background: "Comfortable with Riemannian geometry at the level of 'metric tensor
 llm: "Claude"
 tags: [seed]
 math: true
+topic: geometry
 ---
 
 # Information Geometry Basics

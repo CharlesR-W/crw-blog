@@ -6,6 +6,7 @@ background: "Functional analysis at the level of 'Hilbert spaces, bounded operat
 llm: "Claude"
 tags: [seed]
 math: true
+topic: ml
 ---
 
 # RKHS and Kernel Learning

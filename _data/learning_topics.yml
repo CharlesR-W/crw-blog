@@ -1,0 +1,16 @@
+# Topic dropdowns on /learning/, in display order.  Seed and widget posts pick one with `topic: <id>`
+# in their front matter; a post with no (or an unknown) topic falls into "Other".
+- id: ml
+  title: Machine learning and numerical linear algebra
+- id: statphys
+  title: Statistical physics and renormalization
+- id: probability
+  title: Probability, random matrices and stochastic processes
+- id: geometry
+  title: Geometry, topology and information geometry
+- id: analysis
+  title: Asymptotics and analysis
+- id: dynamics
+  title: Hidden dynamics and computational mechanics
+- id: biology
+  title: Biology and pharmacology

@@ -37,6 +37,10 @@ kind: musing          # optional, right-side badge only
 `notes` -> Notes (Claude-written working notes), `nulla-dies` -> hidden page.
 Untagged posts land on the Research homepage.
 
+On `/learning/`, seed and widget posts are grouped into topic dropdowns by a `topic:` front-matter
+field whose ids live in `_data/learning_topics.yml`; give every new seed or widget one (a post
+without one lands in "Other").
+
 The `long` and `math` badges are computed automatically by `index.md` (from word count
 > 3000 and from `math: true`). Never set `long` by hand.
 

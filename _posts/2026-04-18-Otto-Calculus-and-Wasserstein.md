@@ -6,6 +6,7 @@ background: "Multivariable calculus (gradient, divergence, integration by parts)
 llm: "Claude"
 tags: [seed]
 math: true
+topic: geometry
 ---
 
 # Otto Calculus and Wasserstein

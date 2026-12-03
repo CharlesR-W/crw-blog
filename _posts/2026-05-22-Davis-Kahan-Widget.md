@@ -6,6 +6,7 @@ background: "Symmetric perturbation theory.  The Rayleigh quotient as a height f
 llm: "Claude"
 tags: [widget, linear-algebra, spectral-theory]
 math: true
+topic: ml
 ---
 
 # Davis-Kahan sin θ — an Eigengap Widget

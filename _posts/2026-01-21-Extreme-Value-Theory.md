@@ -6,6 +6,7 @@ background: "Basic probability, familiarity with CLT. The question becomes natur
 llm: "Claude"
 tags: [seed]
 math: true
+topic: probability
 ---
 
 # Extreme Value Theory: Why Maxima Have Universal Statistics

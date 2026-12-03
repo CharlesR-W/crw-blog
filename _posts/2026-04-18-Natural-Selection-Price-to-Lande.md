@@ -6,6 +6,7 @@ background: "Comfortable with basic probability (covariance, conditional expecta
 llm: "Claude"
 tags: [seed]
 math: true
+topic: biology
 ---
 
 # Natural Selection: Price to Lande

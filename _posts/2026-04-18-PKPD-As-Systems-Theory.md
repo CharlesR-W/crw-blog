@@ -6,6 +6,7 @@ background: "Linear systems (Laplace / transfer functions), a little ODE / state
 llm: "Claude"
 tags: [seed]
 math: true
+topic: biology
 ---
 
 # PKPD as Systems Theory

@@ -6,6 +6,7 @@ background: "Comfortable with basic probability, Fokker-Planck / Kolmogorov forw
 llm: "Claude"
 tags: [seed]
 math: true
+topic: biology
 ---
 
 # Natural Selection: Drift, Neutrality, and Resolution Limits

@@ -6,6 +6,7 @@ background: "Basic linear algebra and functional analysis. Some exposure to info
 llm: "GPT-4"
 tags: [seed]
 math: true
+topic: geometry
 ---
 
 # The Surprisingly Small Zoo of Natural Norms and Metrics

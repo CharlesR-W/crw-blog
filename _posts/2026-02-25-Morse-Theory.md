@@ -6,6 +6,7 @@ background: "Multivariable calculus, basic linear algebra, comfort with manifold
 llm: "Claude"
 tags: [seed]
 math: true
+topic: geometry
 ---
 
 # Morse Theory

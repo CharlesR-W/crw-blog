@@ -6,6 +6,7 @@ background: "Calculus, linear algebra, physics intuition. Frustrated by formal d
 llm: "Claude"
 tags: [seed]
 math: true
+topic: geometry
 ---
 
 # Manifolds for the Anti-Mathematician

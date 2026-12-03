@@ -6,6 +6,7 @@ background: "Morse theory at the level of 'Morse Theory', the Witten Laplacian a
 llm: "Claude"
 tags: [seed]
 math: true
+topic: statphys
 ---
 
 # From Witten to Kramers

@@ -6,6 +6,7 @@ background: "One-compartment pharmacokinetics with first-order absorption.  The 
 llm: "Claude"
 tags: [widget]
 math: true
+topic: biology
 ---
 
 # Caffeine in the Body — A PK Widget

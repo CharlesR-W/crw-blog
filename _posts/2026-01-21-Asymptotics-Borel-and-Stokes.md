@@ -6,6 +6,7 @@ background: "Basic complex analysis, comfort with power series. The Stokes pheno
 llm: "Claude"
 tags: [seed]
 math: true
+topic: analysis
 ---
 
 # Asymptotics, Borel Transforms, and Stokes Phenomena

@@ -6,6 +6,7 @@ background: "Comfort with ODEs, basic probability, and the idea of a path integr
 llm: "Claude"
 tags: [seed]
 math: true
+topic: probability
 ---
 
 # SDEs for Physicists

@@ -6,6 +6,7 @@ background: "Familiarity with the Fokker-Planck equation, basic spectral theory,
 llm: "Claude"
 tags: [seed]
 math: true
+topic: geometry
 ---
 
 # The Witten Deformation

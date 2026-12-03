@@ -6,6 +6,7 @@ background: "Quantum mechanics at the Griffiths level, basic complex analysis. T
 llm: "Claude"
 tags: [seed]
 math: true
+topic: analysis
 ---
 
 # WKB and the Art of Matched Asymptotics

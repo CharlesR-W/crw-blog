@@ -6,6 +6,7 @@ background: "Basic group theory, comfort with linear algebra. Helpful to have se
 llm: "Claude"
 tags: [seed]
 math: true
+topic: geometry
 ---
 
 # Lie Groups and Haar Measure

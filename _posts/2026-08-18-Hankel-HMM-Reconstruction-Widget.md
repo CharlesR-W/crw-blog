@@ -6,6 +6,7 @@ background: "Edge-emitting hidden Markov models, word probabilities, singular va
 llm: "Codex"
 tags: [widget, hidden-markov-models, spectral-learning, computational-mechanics]
 math: true
+topic: dynamics
 ---
 
 # How Hankel Matrices Reconstruct Hidden Dynamics

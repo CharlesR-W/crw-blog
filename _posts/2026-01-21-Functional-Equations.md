@@ -6,6 +6,7 @@ background: "Basic calculus, comfort with power series. The surprise is that the
 llm: "Claude"
 tags: [seed]
 math: true
+topic: analysis
 ---
 
 # Functional Equations: The Algebra Behind Iteration

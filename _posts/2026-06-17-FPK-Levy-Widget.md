@@ -6,6 +6,7 @@ background: "Additive noise channels and mutual information.  Smith's 1971 theor
 llm: "Claude"
 tags: [widget, information-theory, levy-processes, stochastic-processes]
 math: true
+topic: probability
 ---
 
 # Noisy-Channel Codebooks & Lévy Noise — a Widget

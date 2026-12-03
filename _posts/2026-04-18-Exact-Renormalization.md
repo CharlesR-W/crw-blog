@@ -6,6 +6,7 @@ background: "A first course in QFT (you've seen path integrals and one-loop diag
 llm: "Claude"
 tags: [seed]
 math: true
+topic: statphys
 ---
 
 # Exact Renormalization from Many Angles

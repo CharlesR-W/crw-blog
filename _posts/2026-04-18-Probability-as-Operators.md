@@ -6,6 +6,7 @@ background: "Comfortable with Hilbert spaces, bounded/compact operators, and bas
 llm: "Claude"
 tags: [seed]
 math: true
+topic: probability
 ---
 
 # Probability as Operators

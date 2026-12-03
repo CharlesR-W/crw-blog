@@ -6,6 +6,7 @@ background: "Basic probability, some information theory (entropy, mutual informa
 llm: "Claude"
 tags: [seed]
 math: true
+topic: dynamics
 ---
 
 # Computational Mechanics and Epsilon Machines

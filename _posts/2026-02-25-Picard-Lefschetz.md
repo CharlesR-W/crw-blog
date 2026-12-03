@@ -6,6 +6,7 @@ background: "Basic complex analysis (Cauchy's theorem, residues, contour deforma
 llm: "Claude"
 tags: [seed]
 math: true
+topic: analysis
 ---
 
 # Picard-Lefschetz Theory, or: Integration Contours as Linear Algebra

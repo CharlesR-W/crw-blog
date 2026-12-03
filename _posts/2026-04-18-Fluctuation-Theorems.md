@@ -6,6 +6,7 @@ background: "Graduate stat mech (Gibbs ensembles, free energy, detailed balance)
 llm: "Claude"
 tags: [seed]
 math: true
+topic: statphys
 ---
 
 # Fluctuation Theorems

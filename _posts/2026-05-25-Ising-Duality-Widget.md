@@ -6,6 +6,7 @@ background: "Two-dimensional nearest-neighbour ferromagnetic Ising model.  Wolff
 llm: "Claude"
 tags: [widget, statistical-mechanics]
 math: true
+topic: statphys
 ---
 
 # The 2D Ising Model and Its Self-Dual Critical Point
