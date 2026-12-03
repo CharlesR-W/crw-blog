@@ -9,10 +9,11 @@ My research writing: physics, math, information theory, learning theory, and the
 
 **The other pages:**
 
+- <a href="{{ '/experiments/' | relative_url }}">Experiments</a> — interactive viewers for my current experiments, newest first.
 - <a href="{{ '/writing/' | relative_url }}">Non-Research Writing</a> — non-research pieces: essays, translations, poetry.
 - <a href="{{ '/notes/' | relative_url }}">AI-Written Notes</a> — working notes on what I am currently thinking about, written up by an LLM from my drafts.
-- <a href="{{ '/seeds/' | relative_url }}">Curated Tutorial Prompts</a> — mini-curricula and hands-on tutorials to feed to an LLM or work through yourself.
-- <a href="{{ '/widgets/' | relative_url }}">Widgets</a> — small interactive toys that run in the browser.
+- <a href="{{ '/learning/' | relative_url }}">Tutorials and Teaching</a> — mini-curricula and tutorial prompts to feed to an LLM or work through yourself, and small interactive widgets that run in the browser.
+- <a href="https://charlesr-w.github.io/illustrated-input/">Language Books</a> — graded illustrated readers for language learners.
 - <a href="{{ '/cv/' | relative_url }}">About and CV</a> — who I am, and my CV.
 
 <!-- hidden: · <a href="{{ '/nulla-dies/' | relative_url }}">Nulla Dies</a> -->
