@@ -4,10 +4,48 @@
 # (url is relative to `site` unless it starts with http).
 # `thumb` lives in assets/experiments/ (800x500 webp, a figure from the viewer).
 
+- repo: TransformerModes
+  title: Transformer Modes
+  subtitle: What do a language model's similar tokens have in common?
+  site: https://charlesr-w.github.io/TransformerModes/
+  pushed: 2026-11-30
+  kind: viewer + experiments
+  blurb: Which tokens does a language model hold alike, and what do they share? Neighbours under memory kernels in Pythia-1b and OLMo-1B on 32 Pile documents, a depth embedding of all 17 layers, and earlier text placed by how one block answers what comes next.
+  items:
+    - { label: "Where are a token's most similar tokens?", url: "#experiments/x-e1-neighbours" }
+    - { label: "Do similar tokens agree about what comes next?", url: "#experiments/x-e2-concordance" }
+    - { label: "What did this decide for the next stage?", url: "#experiments/x-e3-selection" }
+    - { label: "Depth embedding of tokens", url: "#experiments/x-d1-depth" }
+    - { label: "Which earlier text does one block of a model tell apart?", url: "#experiments/x-h1-layer-states" }
+    - { label: "Viewer", url: "#viewer" }
+    - { label: "Depth embedding", url: "#depth" }
+    - { label: "Layer states", url: "#layers" }
+    - { label: "Method", url: "#method" }
+
+- repo: NeuralMatrixFactorization
+  title: Neurons as Matrix Factorization Machines
+  subtitle: Matrix factorization as the basic abstraction for what neurons learn
+  site: https://charlesr-w.github.io/NeuralMatrixFactorization/
+  post: /Neural-Circuits-as-Variational-Linear-Algebra/
+  pushed: 2026-11-28
+  kind: interactive essay (draft)
+  blurb: A Hebbian/anti-Hebbian circuit with only local rules, read as a matrix factorization algorithm. Settling activity infers the codes and synaptic change learns, and three physiological settings choose what is fit. Wiring recipes for PCA, k-means, nonnegative ICA and CCA, all on small synthetic examples. Companion to Neural Circuits as Variational Linear Algebra.
+  items:
+    - { label: "Why care about matrix factorization?", url: "#why" }
+    - { label: "What is a matrix factorization?", url: "#intro" }
+    - { label: "How is a factorization computed?", url: "#alternate" }
+    - { label: "Can neurons take these two steps?", url: "#hero" }
+    - { label: "What chooses which factorization the circuit computes?", url: "#dials" }
+    - { label: "To get a known factorization, how would you wire the circuit?", url: "#cookbook" }
+    - { label: "Is the learning rule an algorithm, or only like one?", url: "#versus" }
+    - { label: "Can the answer be read from the weights?", url: "#readout" }
+    - { label: "What does this suggest?", url: "#close" }
+    - { label: "Where does this come from, and how far can it be trusted?", url: "#more" }
+
 - repo: DepthEmbedding
   title: Depth Embedding
   site: https://charlesr-w.github.io/DepthEmbedding/
-  pushed: 2026-11-22
+  pushed: 2026-11-26
   kind: viewer + experiments
   blurb: CIFAR-10 probe images moving through the layers of ResNets, plotted in the low space of one operator per network. Press play to watch the cloud move from input to logits. Companion to Coherent Modes.
   items:
