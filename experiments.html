@@ -61,15 +61,16 @@ permalink: /experiments/
 {% assign xps = site.data.experiments | sort: "pushed" | reverse %}
 
 <div class="xp-toc" id="xp-toc">
-  {% for x in xps limit: 3 %}<a href="#{{ x.repo }}" data-repo="{{ x.repo }}">{{ x.title }}</a><span class="sep">·</span>{% endfor %}<a href="#xp-archive" class="xp-archive-link">Archived ({{ xps.size | minus: 3 }})</a>
+  {% for x in xps limit: 3 %}<a href="#{{ x.id | default: x.repo }}" data-id="{{ x.id | default: x.repo }}">{{ x.title }}</a><span class="sep">·</span>{% endfor %}<a href="#xp-archive" class="xp-archive-link">Archived ({{ xps.size | minus: 3 }})</a>
 </div>
 
 {% capture cards %}
 {% for x in xps %}
   {% assign base = x.site | split: "#" | first %}
-  <article class="xp-card" id="{{ x.repo }}" data-repo="{{ x.repo }}" data-title="{{ x.title | escape }}" data-pushed="{{ x.pushed | date: '%Y-%m-%d' }}">
+  {% assign cid = x.id | default: x.repo %}
+  <article class="xp-card" id="{{ cid }}" data-repo="{{ x.repo }}" data-title="{{ x.title | escape }}" data-pushed="{{ x.pushed | date: '%Y-%m-%d' }}">
     <a class="xp-thumb" href="{{ x.site }}" aria-hidden="true" tabindex="-1">
-      <img src="{{ '/assets/experiments/' | append: x.repo | append: '.webp' | relative_url }}" alt="" loading="lazy" width="800" height="500">
+      <img src="{{ '/assets/experiments/' | append: cid | append: '.webp' | relative_url }}" alt="" loading="lazy" width="800" height="500">
     </a>
     <div class="xp-body">
       <div class="xp-meta"><span>{{ x.kind }}</span><span class="xp-date" title="Last push to the repository">pushed {{ x.pushed | date: "%-d %b %Y" }}</span></div>
@@ -141,7 +142,7 @@ permalink: /experiments/
     al.textContent = 'Archived (' + old.length + ')';
     toc.innerHTML = '';
     recent.forEach(function (c) {
-      var a = document.createElement('a'); a.href = '#' + c.id; a.dataset.repo = c.dataset.repo; a.textContent = c.dataset.title;
+      var a = document.createElement('a'); a.href = '#' + c.id; a.dataset.id = c.id; a.textContent = c.dataset.title;
       var s = document.createElement('span'); s.className = 'sep'; s.textContent = '·';
       toc.appendChild(a); toc.appendChild(s);
     });
@@ -163,7 +164,7 @@ permalink: /experiments/
     cards.forEach(function (c) {
       var hit = !q || c.textContent.toLowerCase().indexOf(q) !== -1;
       c.hidden = !hit;
-      var tl = toc.querySelector('a[data-repo="' + c.dataset.repo + '"]');
+      var tl = toc.querySelector('a[data-id="' + c.id + '"]');
       if (tl) tl.style.opacity = hit ? '' : '0.35';
       if (hit) shown++;
       if (q && hit && c.dataset.archived) archive.open = true;
