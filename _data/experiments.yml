@@ -4,6 +4,20 @@
 # (url is relative to `site` unless it starts with http).
 # `thumb` lives in assets/experiments/ (800x500 webp, a figure from the viewer).
 
+- repo: LayerSpace
+  title: Layer Space
+  subtitle: One inner-product space for the layers of many networks
+  site: https://charlesr-w.github.io/LayerSpace/experiments/embedding.html
+  pushed: 2026-12-03
+  kind: viewer + experiments
+  blurb: Every layer of 46 vision networks as a point in one space, each network a path from its first site to its readout. Layers are compared through their random walks on 2,000 shared probe images. The map draws them in 2-D or 3-D under four layouts, scores each picture against the true angles, and shows which of a layer's real neighbours the picture has moved away.
+  items:
+    - { label: "The layer map: every layer as a point, in 2-D or 3-D", url: "https://charlesr-w.github.io/LayerSpace/experiments/embedding.html" }
+    - { label: "Are layers at the same depth of separately trained ResNet-20s close?", url: "https://charlesr-w.github.io/LayerSpace/experiments/stage1.html" }
+    - { label: "Do pretrained networks of different architecture and training pass near each other?", url: "https://charlesr-w.github.io/LayerSpace/experiments/stage2.html" }
+    - { label: "Method", url: "https://charlesr-w.github.io/LayerSpace/method.html" }
+    - { label: "Overview", url: "https://charlesr-w.github.io/LayerSpace/" }
+
 - repo: TransformerModes
   title: Transformer Modes
   subtitle: What do a language model's similar tokens have in common?
