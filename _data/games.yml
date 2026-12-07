@@ -46,3 +46,14 @@
   repo: AstronomyGame
   kind: browser · astronomy puzzle
   blurb: You are made keeper of a settlement's log of the sky, twelve bearings to every turn of the clock for two hundred years, with an almanac that has begun to be wrong. You sort the lights that keep their places from the ones that wander, build a machine of wheels and arms meant to move as the sky does, and stake it against a rival's machine on a season nobody has seen yet. Nothing tells you how the sky works; you find out from what your machine leaves unexplained. Three chapters so far; best on a laptop or desktop screen.
+
+- id: arctic-station
+  draft: true   # remove once the GitHub release arctic-station-v0.1 is published (it is a draft now)
+  title: Arctic Station
+  subtitle: A walk through an empty research station in the snow
+  play: https://github.com/CharlesR-W/Wander/releases/download/arctic-station-v0.1/arctic-station-0.1-linux.zip
+  play_label: Download for Linux (346 MB)
+  repo: Wander
+  kind: download · walking
+  blurb: A first-person walk through an Arctic research station, comfortable and well kept, with nobody in it. A long library under a glass roof, a lounge, a tower, an observatory and a cavern in the ice, with snow blowing outside. Somewhere to wander slowly, perhaps with an audiobook. Free; Linux only for now.
+  credits: https://github.com/CharlesR-W/Wander/blob/main/CREDITS.md
