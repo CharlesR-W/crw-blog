@@ -1,0 +1,12 @@
+# Games shown on /games/. One entry per game; `thumb` is assets/games/<id>.webp (800x500).
+# `play` is the link to play or download it; `repo` (optional) is the GitHub repository name.
+# Set `draft: true` to keep an entry off the page until it is ready.
+
+- id: machine-epsilon
+  title: Machine Epsilon
+  subtitle: A programming puzzle game about rounding error
+  play: https://charlesr-w.github.io/MachineEpsilon/
+  play_label: Play in the browser ↗
+  repo: MachineEpsilon
+  kind: browser · puzzle
+  blurb: It is 1958, and the Bureau's new computer keeps every number to three significant digits. Clients send jobs (solve these equations, fit this survey, find the bridge's frequencies) and you write the programs, scored on time, size and error. The obvious program usually fails in a way that shows you why, and along the way you reinvent numerical linear algebra.

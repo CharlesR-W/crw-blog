@@ -1,0 +1,48 @@
+---
+layout: default
+title: Games
+permalink: /games/
+---
+
+<style>
+  .gm-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4em; margin-top: 1.2em; }
+  .gm-card { background: var(--card-bg); border: 1px solid #1f1f1f; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+  .gm-thumb { display: block; aspect-ratio: 8 / 5; overflow: hidden; background: #111; }
+  .gm-thumb img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; display: block; transition: transform 0.25s ease; }
+  .gm-thumb:hover img { transform: scale(1.03); }
+  .gm-body { padding: 0.9em 1em 1em; display: flex; flex-direction: column; flex: 1; }
+  .gm-meta { font-size: 0.78em; color: var(--muted); margin-bottom: 0.3em; text-transform: uppercase; letter-spacing: 0.04em; }
+  .gm-card h3 { margin: 0; font-size: 1.12em; line-height: 1.3; }
+  .gm-card h3 a { color: var(--text); }
+  .gm-card h3 a:hover { color: var(--accent); }
+  .gm-sub { font-size: 0.86em; color: var(--muted); font-style: italic; margin-top: 0.15em; }
+  .gm-blurb { font-size: 0.9em; margin: 0.55em 0 0.7em; flex: 1; }
+  .gm-links { font-size: 0.88em; display: flex; flex-wrap: wrap; gap: 0.4em 1.1em; }
+  .gm-links a { white-space: nowrap; }
+  @media (max-width: 700px) { .gm-grid { grid-template-columns: minmax(0, 1fr); } }
+</style>
+
+<h2>Games</h2>
+
+<p>Small games I have made.</p>
+
+<div class="gm-grid">
+{% for g in site.data.games %}{% unless g.draft %}
+  <article class="gm-card" id="{{ g.id }}">
+    <a class="gm-thumb" href="{{ g.play }}" aria-hidden="true" tabindex="-1">
+      <img src="{{ '/assets/games/' | append: g.id | append: '.webp' | relative_url }}" alt="" loading="lazy" width="800" height="500">
+    </a>
+    <div class="gm-body">
+      <div class="gm-meta">{{ g.kind }}</div>
+      <h3><a href="{{ g.play }}">{{ g.title }}</a></h3>
+      {% if g.subtitle %}<div class="gm-sub">{{ g.subtitle }}</div>{% endif %}
+      <div class="gm-blurb">{{ g.blurb }}</div>
+      <div class="gm-links">
+        <a href="{{ g.play }}">{{ g.play_label | default: "Play ↗" }}</a>
+        {% if g.repo %}<a href="https://github.com/CharlesR-W/{{ g.repo }}">Repository</a>{% endif %}
+        {% if g.credits %}<a href="{{ g.credits }}">Credits</a>{% endif %}
+      </div>
+    </div>
+  </article>
+{% endunless %}{% endfor %}
+</div>
