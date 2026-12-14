@@ -4,3 +4,6 @@ _site/
 jekyll.log
 jekyll.pid
 vendor/bundle/
+
+# per-stage development builds of the graph-geometry widget
+assets/widgets/graph-geometry-src/.dev/

@@ -1,0 +1,35 @@
+/* stage 5 "gram" */
+.gram-top { align-items: flex-end; gap: 10px 14px; }
+.gram-modes .row { gap: 6px; }
+.gram-modes .btn { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; padding: 5px 10px; text-align: left; }
+.gram-modes .btn.on { background: rgba(204,121,167,.18); border-color: var(--purple); }
+.gram-modes .btn:hover { border-color: var(--purple); }
+.gm-main { font-size: 13px; }
+.gm-sub { font-size: 11px; color: var(--muted); }
+.gram-formula { min-height: 46px; margin: 2px 0 6px; font-size: 14.5px; line-height: 1.45; }
+.gram-time { display: flex; gap: 12px; align-items: flex-end; margin: 0 0 10px; }
+.gram-time .gram-tslider { flex: 1 1 auto; }
+.gram-time .gram-tslider.off { opacity: .35; }
+.gram-time .gram-play { flex: 0 0 auto; min-width: 86px; }
+.gram-views { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: "shape gram embed"; gap: 10px; align-items: start; }
+.gram-a-shape { grid-area: shape; } .gram-a-gram { grid-area: gram; } .gram-a-embed { grid-area: embed; }
+.gram-views .panel h3 b:first-child { display: inline-block; min-width: 1em; color: var(--paper); }
+.gram-spechead { font-size: 11.5px; color: var(--muted); margin: 8px 0 4px; }
+.gram-spechead b { color: var(--ink); }
+.gram-spec { border-radius: 7px; }
+.gram-chips { min-height: 31px; }
+/* captions change with the recipe: reserve the tallest so nothing below moves */
+.gram-pshape .cap { min-height: 80px; }
+.gram-pemb .cap { min-height: 64px; }
+.gram-pgram .cap { min-height: 83px; }
+.gram-fact b { color: var(--ink); }
+@media (max-width: 620px) {
+  .gram-views { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "shape embed" "gram gram"; gap: 8px; }
+  .gram-views .panel { padding: 6px; }
+  .gram-formula { min-height: 62px; font-size: 13.5px; }
+  .gram-pshape .cap { min-height: 129px; }
+  .gram-pemb .cap { min-height: 97px; }
+  .gram-pgram .cap { min-height: 67px; }
+  .gram-modes .btn { flex: 1 1 44%; }
+  .gram-chips { min-height: 102px; }
+}

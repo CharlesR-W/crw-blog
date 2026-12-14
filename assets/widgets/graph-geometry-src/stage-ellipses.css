@@ -1,0 +1,5 @@
+/* stage 2 (ellipses) */
+.ell-grp { display: inline-flex; gap: 6px; align-items: center; margin-right: 8px; }
+.ell-grp .lab { white-space: nowrap; }
+@media (max-width: 760px) { .views.three.ell-views { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .views.three.ell-views { grid-template-columns: 1fr; } .ell-views .ell-graph { order: 3; } }

@@ -1,0 +1,27 @@
+/* Stage 6: the dictionary table beside one graph view. */
+.dict { display: grid; grid-template-columns: minmax(300px, 0.78fr) minmax(0, 1fr); grid-template-areas: "table view" "detail detail"; gap: 10px; align-items: start; }
+.dict-table { grid-area: table; } .dict-view { grid-area: view; } .dict-detail { grid-area: detail; }
+.dict-head, .dict-row { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; align-items: center; }
+.dict-head { padding: 0 9px 4px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+.dict-row { width: 100%; min-height: 42px; padding: 5px 8px; text-align: left; background: none; border: 1px solid transparent; border-top-color: var(--line); border-radius: 0; cursor: pointer; }
+.dict-row:hover { background: rgba(255,255,255,.04); }
+.dict-row.on { background: rgba(86,180,233,.15); border-color: var(--blue); border-radius: 8px; }
+.dict-row.on + .dict-row { border-top-color: transparent; }
+.dict-row .s { font-family: Georgia, "Times New Roman", serif; font-size: 16px; color: var(--paper); line-height: 1.15; }
+.dict-row .s small { display: block; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 11px; color: var(--muted); }
+.dict-row .g { font-family: Georgia, "Times New Roman", serif; font-size: 14px; color: var(--ink); line-height: 1.3; }
+.dict-row sub, .dict-row sup, .dict-read sub, .dict-read sup { font-size: 70%; line-height: 0; }
+.dict-detail { padding: 9px 12px; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 14px; align-items: center; min-height: 118px; }
+.dict-detail.noplot { grid-template-columns: minmax(0, 1fr); }
+.dict-detail.noplot .dict-plot { display: none; }
+.dict-read { font-size: 13px; line-height: 1.5; color: var(--paper); font-variant-numeric: tabular-nums; }
+.dict-read .m { color: var(--muted); font-size: 12px; }
+.dict-read .chips { margin: 0 0 6px; }
+.dict-plot .gg-canvas { border: 0; background: none; }
+@media (max-width: 700px) {
+  .dict { grid-template-columns: minmax(0, 1fr); grid-template-areas: "table" "view" "detail"; }
+  .dict-detail { grid-template-columns: minmax(0, 1fr); min-height: 100px; align-items: start; }
+  .dict-head, .dict-row { grid-template-columns: 78px minmax(0, 1fr); }
+  .dict-row { min-height: 38px; padding: 3px 6px; }
+  .dict-row .s { font-size: 15px; } .dict-row .g { font-size: 13px; }
+}

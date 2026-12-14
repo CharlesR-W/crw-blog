@@ -1,0 +1,17 @@
+/* Stage "forget": two node pictures with a narrower distance scatter between them. */
+.fg-views { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .74fr) minmax(0, 1fr); gap: 10px; align-items: start; }
+.fg-views .fg-mid .gg-canvas { aspect-ratio: .78 !important; }
+.fg-sub { color: var(--faint); font-weight: 400; }
+.fg-ramp { display: inline-block; width: 46px; height: 9px; border-radius: 2px; vertical-align: 0; margin-right: 6px; background: linear-gradient(90deg, #233f55, #56b4e9 72%, #a2d5f3); }
+.fg-legend .sw { margin-left: 2px; }
+@media (max-width: 700px) {
+  .fg-views { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fg-views .fg-mid { grid-column: 1 / -1; order: 3; max-width: 360px; width: 100%; justify-self: center; }
+  .fg-views .fg-mid .gg-canvas { aspect-ratio: 1.15 !important; }
+}
+/* Phones: the two pictures stay side by side, so the slider's effect on both is visible at once. */
+@media (max-width: 520px) {
+  .fg-views { gap: 6px; }
+  .fg-views .fg-mid { max-width: none; }
+  .fg-sub { display: none; }
+}

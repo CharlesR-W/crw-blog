@@ -1,0 +1,13 @@
+/* stage 1 (koopman): one large state-space panel with four small linked panels beside it */
+.kp-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "a a b c" "a a d e"; gap: 10px; align-items: start; }
+.kp-a { grid-area: a; } .kp-b { grid-area: b; } .kp-c { grid-area: c; } .kp-d { grid-area: d; } .kp-e { grid-area: e; }
+.kp-grid .panel .cap { min-height: 4.3em; }
+.kp-grid .chips { margin: 8px 0 0; }
+.kp-grid .chips .chip b { display: inline-block; min-width: 3.4em; text-align: right; }
+.kp-grid .kp-a .cap { min-height: 2.8em; }
+.kp-k { font-weight: 650; }
+@media (max-width: 640px) {
+  .kp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "a a" "b c" "d e"; }
+  .kp-grid .panel .cap { min-height: 5.6em; }
+  .kp-grid .kp-a .cap { min-height: 0; }
+}
