@@ -10,3 +10,12 @@
   repo: MachineEpsilon
   kind: browser · puzzle
   blurb: It is 1958, and the Bureau's new computer keeps every number to three significant digits. Clients send jobs (solve these equations, fit this survey, find the bridge's frequencies) and you write the programs, scored on time, size and error. The obvious program usually fails in a way that shows you why, and along the way you reinvent numerical linear algebra.
+
+- id: zinc
+  title: Zinc
+  subtitle: A construction game about electromagnetism
+  play: https://charlesr-w.github.io/Zinc/
+  play_label: Play in the browser ↗
+  repo: Zinc
+  kind: browser · construction
+  blurb: A workbench with a cell, a key, a compass and iron filings. You paint copper wire and soft iron onto the bench, close the key, and the filings show the field. Six benches run from turning a compass needle with one wire to lighting a lamp from a spinning magnet; a seventh has no goal.
