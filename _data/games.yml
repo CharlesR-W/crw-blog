@@ -28,3 +28,12 @@
   repo: Caloric
   kind: browser · engineering puzzle
   blurb: A mine is filling with water, and you have a boiler, a cylinder and a rocking beam. You work the valves by hand, then cut a timing drum to do it for you, then lay the pipes yourself, and at last condense the steam in a separate cold vessel to save coal. Everything is drawn in section, so you can watch the steam and the spray do the work. Seven contracts; a first chapter.
+
+- id: long-watch
+  title: The Long Watch
+  subtitle: A game about working out how a sky moves
+  play: https://charlesr-w.github.io/AstronomyGame/
+  play_label: Play in the browser ↗
+  repo: AstronomyGame
+  kind: browser · astronomy puzzle
+  blurb: You are made keeper of a settlement's log of the sky, twelve bearings to every turn of the clock for two hundred years, with an almanac that has begun to be wrong. You sort the lights that keep their places from the ones that wander, build a machine of wheels and arms meant to move as the sky does, and stake it against a rival's machine on a season nobody has seen yet. Nothing tells you how the sky works; you find out from what your machine leaves unexplained. Three chapters so far; best on a laptop or desktop screen.
