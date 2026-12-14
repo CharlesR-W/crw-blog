@@ -19,3 +19,12 @@
   repo: Zinc
   kind: browser · construction
   blurb: A workbench with a cell, a key, a compass and iron filings. You paint copper wire and soft iron onto the bench, close the key, and the filings show the field. Six benches run from turning a compass needle with one wire to lighting a lamp from a spinning magnet; a seventh has no goal.
+
+- id: caloric
+  title: Caloric
+  subtitle: A puzzle game about steam engines and the coal they burn
+  play: https://charlesr-w.github.io/Caloric/
+  play_label: Play in the browser ↗
+  repo: Caloric
+  kind: browser · engineering puzzle
+  blurb: A mine is filling with water, and you have a boiler, a cylinder and a rocking beam. You work the valves by hand, then cut a timing drum to do it for you, then lay the pipes yourself, and at last condense the steam in a separate cold vessel to save coal. Everything is drawn in section, so you can watch the steam and the spray do the work. Seven contracts; a first chapter.
