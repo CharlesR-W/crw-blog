@@ -11,6 +11,15 @@
   kind: browser · puzzle
   blurb: It is 1958, and the Bureau's new computer keeps every number to three significant digits. Clients send jobs (solve these equations, fit this survey, find the bridge's frequencies) and you write the programs, scored on time, size and error. The obvious program usually fails in a way that shows you why, and along the way you reinvent numerical linear algebra.
 
+- id: fire-together
+  title: Fire Together
+  subtitle: A circuit-building puzzle game about how brains compute
+  play: https://charlesr-w.github.io/FireTogether/
+  play_label: Play in the browser ↗
+  repo: FireTogether
+  kind: browser · puzzle
+  blurb: Each job card says what a circuit must do (fire only when two inputs coincide, keep a network from running away, let one action through and hold the rest) and you build it from neurons, synapses, ion channels, learning rules and, at the end, drugs. You work under the brain's own constraints, so a cell has one transmitter and nobody sets the weights by hand. The obvious circuit usually fails in a way that shows you why, and then the game names the real circuit you have just rebuilt. 38 levels, with a notebook that exports as flashcards.
+
 - id: zinc
   title: Zinc
   subtitle: A construction game about electromagnetism
