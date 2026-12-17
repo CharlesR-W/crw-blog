@@ -35,7 +35,7 @@ permalink: /date-me/
   .footnotes { font-size: 0.85rem; color: var(--muted); border-top: 1px solid rgba(255,255,255,0.1); margin-top: 1.5rem; padding-top: 0.5rem; }
 </style>
 
-<p class="dm-meta">Last endorsed: 14 December 2026 · <a href="mailto:CharlesRW@protonmail.com">Email me</a></p>
+<p class="dm-meta">Last endorsed: 14 December 2026</p>
 
 <div class="dm-top">
 <img src="{{ '/images/date-me/4.jpg' | relative_url }}" alt="Photo of Charles">
