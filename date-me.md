@@ -107,7 +107,7 @@ I have never been on a date or romantically involved before, but definitely want
 
 </div>
 
-I tried not to let myself go overboard with the text here. If you're interested, feel free to [send me a message](mailto:CharlesRW@protonmail.com): a few sentences about yourself, and a picture if you're comfortable.
+I tried not to let myself go overboard with the text here. If you're interested, please feel free to [send me an email](mailto:CharlesRW@protonmail.com) - a few sentences about yourself, a picture if you're comfortable, or your own date-me-doc if you've one to hand.
 
 If you know me and know someone who you think might be a good fit, please feel free to pass this document on.
 
