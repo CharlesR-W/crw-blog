@@ -6,7 +6,6 @@ permalink: /date-me/
 
 <style>
   .dm-meta { color: var(--muted); font-size: 0.9rem; margin-top: -0.5rem; }
-  .dm-toc { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 1rem 0 1.5rem; font-size: 0.95rem; }
   .dm-card {
     border: 1px solid rgba(255,255,255,0.12); border-radius: 8px;
     background: rgba(255,255,255,0.025); padding: 0.75rem 1.1rem; margin: 1rem 0;
@@ -54,11 +53,6 @@ permalink: /date-me/
 </dl>
 </details>
 </div>
-
-<nav class="dm-toc">
-  <a href="#about-me">About me</a>
-  <a href="#looking-for">What I'm looking for</a>
-</nav>
 
 ## About me
 
