@@ -98,6 +98,8 @@ Outside of my work, I enjoy studying physics, pharmacology, economics, philosoph
 
 I value hard work, simplicity, curiosity, and integrity.  I believe in a moral imperative, *sed prudentius*, technologically to eliminate intense involuntary suffering.
 
+I'm also looking for a partner — see my [date-me doc]({{ '/date-me/' | relative_url }}).
+
 ---
 
 ## CV
