@@ -27,12 +27,12 @@ permalink: /date-me/
   .dm-pair > .dm-text > p { margin-top: 0; }
   .dm-side { flex: none; width: 230px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
   .dm-side img { width: 100%; height: 125px; object-fit: cover; object-position: center 30%; border-radius: 5px; display: block; }
-  .dm-side a:only-child, .dm-side a:last-child:nth-child(odd) { grid-column: span 2; }
-  .dm-side a:last-child:nth-child(odd) img { height: 140px; }
+  .dm-side a.wide { grid-column: span 2; }
+  .dm-side a.wide img { height: auto; }
   .dm-list h3 { font-size: 1.05rem; margin: 1.4rem 0 0.4rem; }
   .dm-list ul { margin-top: 0.3rem; }
   .dm-note { color: var(--muted); font-size: 0.9rem; font-style: italic; margin: 0 0 0.3rem; }
-  @media (max-width: 640px) { .dm-pair { flex-direction: column; } .dm-side { width: 100%; grid-template-columns: repeat(4, 1fr); } .dm-side a { grid-column: auto !important; } .dm-side img { height: 110px !important; } }
+  @media (max-width: 640px) { .dm-pair { flex-direction: column; } .dm-side { width: 100%; grid-template-columns: repeat(4, 1fr); } .dm-side img { height: 110px; } .dm-side a.wide { grid-column: span 2; } .dm-side a.wide img { height: auto; } }
   .footnotes { font-size: 0.85rem; color: var(--muted); border-top: 1px solid rgba(255,255,255,0.1); margin-top: 1.5rem; padding-top: 0.5rem; }
 </style>
 
@@ -72,6 +72,7 @@ I love learning. A lot of my energy goes towards my research in interpretability
 <a href="{{ '/images/date-me/9.jpg' | relative_url }}"><img src="{{ '/images/date-me/9.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
 <a href="{{ '/images/date-me/1.jpg' | relative_url }}"><img src="{{ '/images/date-me/1.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
 <a href="{{ '/images/date-me/5.jpg' | relative_url }}"><img src="{{ '/images/date-me/5.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
+<a href="{{ '/images/date-me/10.jpg' | relative_url }}"><img src="{{ '/images/date-me/10.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
 </div>
 </div>
 
@@ -82,9 +83,8 @@ I put a lot of effort into optimizing my health, because my default "unoptimized
 I have never been on a date or romantically involved before, but definitely want to! On priors, I expect I value romantic love more highly than most people — it is likely good if the same is true of you.
 </div>
 <div class="dm-side">
-<a href="{{ '/images/date-me/10.jpg' | relative_url }}"><img src="{{ '/images/date-me/10.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
-<a href="{{ '/images/date-me/12.jpg' | relative_url }}"><img src="{{ '/images/date-me/12.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
-<a href="{{ '/images/date-me/11.jpg' | relative_url }}"><img src="{{ '/images/date-me/11.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
+<a href="{{ '/images/date-me/11.jpg' | relative_url }}" class="wide"><img src="{{ '/images/date-me/11.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
+<a href="{{ '/images/date-me/12.jpg' | relative_url }}" class="wide"><img src="{{ '/images/date-me/12.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
 </div>
 </div>
 
