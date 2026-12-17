@@ -69,10 +69,9 @@ I value hard work, simplicity, curiosity, and integrity, and I believe in a mora
 I love learning. A lot of my energy goes towards my research in interpretability ("trying to find the right ontology to understand AI models' cognition") — I fucking love it. Next to that, I enjoy learning languages: I can speak (for variously generous interpretations of "speak") Chinese, Latin, and Ancient Greek; Russian is in-progress-ish. Further interests include history, psychopharmacology,[^pharm] anything applied math… At time of writing, I'm reading Emerson's essays.
 </div>
 <div class="dm-side">
-<a href="{{ '/images/date-me/3.jpg' | relative_url }}"><img src="{{ '/images/date-me/3.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
+<a href="{{ '/images/date-me/9.jpg' | relative_url }}"><img src="{{ '/images/date-me/9.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
 <a href="{{ '/images/date-me/1.jpg' | relative_url }}"><img src="{{ '/images/date-me/1.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
 <a href="{{ '/images/date-me/5.jpg' | relative_url }}"><img src="{{ '/images/date-me/5.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
-<a href="{{ '/images/date-me/2.jpg' | relative_url }}"><img src="{{ '/images/date-me/2.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
 </div>
 </div>
 
@@ -83,9 +82,9 @@ I put a lot of effort into optimizing my health, because my default "unoptimized
 I have never been on a date or romantically involved before, but definitely want to! On priors, I expect I value romantic love more highly than most people — it is likely good if the same is true of you.
 </div>
 <div class="dm-side">
-<a href="{{ '/images/date-me/7.jpg' | relative_url }}"><img src="{{ '/images/date-me/7.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
-<a href="{{ '/images/date-me/6.jpg' | relative_url }}"><img src="{{ '/images/date-me/6.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
-<a href="{{ '/images/date-me/8.jpg' | relative_url }}"><img src="{{ '/images/date-me/8.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
+<a href="{{ '/images/date-me/10.jpg' | relative_url }}"><img src="{{ '/images/date-me/10.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
+<a href="{{ '/images/date-me/12.jpg' | relative_url }}"><img src="{{ '/images/date-me/12.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
+<a href="{{ '/images/date-me/11.jpg' | relative_url }}"><img src="{{ '/images/date-me/11.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
 </div>
 </div>
 
