@@ -53,7 +53,9 @@ permalink: /date-me/
 
 ## About me
 
-I love learning. A lot of my energy goes towards my research in interpretability ("trying to find the right ontology to understand AI models' cognition") — I fucking love it. Next to that, I enjoy learning languages: I can speak (for variously generous interpretations of "speak") Chinese, Latin, and Ancient Greek; Russian is in-progress-ish. Further interests include history, psychopharmacology, anything applied math… At time of writing, I'm reading Emerson's essays.
+I value hard work, simplicity, curiosity, and integrity, and I believe in a moral imperative, *sed prudentius*, technologically to eliminate intense involuntary suffering.
+
+I love learning. A lot of my energy goes towards my research in interpretability ("trying to find the right ontology to understand AI models' cognition") — I fucking love it. Next to that, I enjoy learning languages: I can speak (for variously generous interpretations of "speak") Chinese, Latin, and Ancient Greek; Russian is in-progress-ish. Further interests include history, psychopharmacology (the boring kind, where I know what an imidazoline receptor is, not the oneness-with-the-universe kind — I don't do any recreational drugs, including alcohol), anything applied math… At time of writing, I'm reading Emerson's essays.
 
 <div class="dm-row">
 <a href="{{ '/images/date-me/3.jpg' | relative_url }}"><img src="{{ '/images/date-me/3.jpg' | relative_url }}" alt="Photo of Charles" loading="lazy"></a>
@@ -92,6 +94,9 @@ I have never been on a date or romantically involved before, but definitely want
 - Strength of character / sense of self-authorship
 - Cares about living healthily
 - Physically attractive
+- Lives in the Bay Area (preferred)
 </div>
 
-I tried not to let myself go overboard with the text here. Should you find yourself interested, please feel free to [send me an email](mailto:CharlesRW@protonmail.com) and we can share a coffee.
+I tried not to let myself go overboard with the text here. If you're interested, feel free to [send me a message](mailto:CharlesRW@protonmail.com) — a few sentences about yourself, a picture if you're comfortable — and we can share a coffee.
+
+If you know me and know someone who you think might be a good fit, please feel free to pass this document on.
